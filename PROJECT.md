@@ -36,3 +36,7 @@ Codex负责本轮工程；下一轮工程owner须明确。锦鲤报告遛弯瓜�
 恢复源码：新目录clone同仓库，运行上述测试/构建，比较index.html字节摘要；代码回退保留业务ID和浏览器存档。用户本机记录恢复：先通过浏览器开发工具把本站pumpkin-events-v2:<原pathname>:selected/:stars/:settings/:theme四个key的原始字符串独立保存；用隔离同路径测试存储恢复，确认JSON与id后，再对原浏览器导入。不要清空整个站点存储，不扫描或替换其他应用key。尚无界面备份/云端恢复，新增这类功能另立任务。
 
 已验证/限制与确切commit见docs/architecture-acceptance.md；本任务状态在Webs/docs/五站架构对齐-2026-10-28.md。
+
+## 自定义域名
+
+GitHub Pages 的地址设为 https://walk.codusk.site/ 。保留主分支的 CNAME。活动、蟹鱼游等同源浏览器存档仍保留在原域名的浏览器储存区。
